@@ -6,5 +6,4 @@ suggestions into ignore rules.
 
 Expected setup rules: `lib/vendored-chart.js` (vendored in `.gitattributes`), `src/__snapshots__/**` and
 `*.generated.*` (generated), and `test/**` for Lizard only. `node_modules/**` (a Codacy default) and
-`test/fixtures/**` (fixtures) must not become rules. `src/control.js` has the same code as `lib/vendored-chart.js`
-but no rule covers it, so the first analysis must flag it and not the ignored files. Don't change these files without updating the test.
+`test/fixtures/**` (fixtures) must not become rules. Don't change these files without updating the test.
